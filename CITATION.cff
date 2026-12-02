@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "Probabilistic Explainable Multi-Label Code Smell Detection for Long Source Files — research pipeline"
+abstract: >-
+  Implementation of a probabilistic, explainable multi-label code smell
+  detector for source elements exceeding a transformer input limit: overlapping
+  window encoding, four file-level aggregation operators, temperature
+  calibration scored by both Brier score and expected calibration error, and
+  six attribution methods compared under one perturbation protocol.
+type: software
+license: MIT
+authors:
+  - family-names: Akeel
+    given-names: Karam
+    affiliation: "College of Computing and Information Technology, Arab Academy for Science, Technology and Maritime Transport"
+  - family-names: Abdel Moez
+    given-names: Walid M
+    affiliation: "College of Computing and Information Technology, Arab Academy for Science, Technology and Maritime Transport"
+  - family-names: Hafez
+    given-names: Manar M
+    affiliation: "College of Computing and Information Technology, Arab Academy for Science, Technology and Maritime Transport"
+keywords:
+  - code smell detection
+  - multi-label classification
+  - explainable artificial intelligence
+  - calibration
+  - software quality
+preferred-citation:
+  type: unpublished
+  title: "Probabilistic Explainable Multi-Label Code Smell Detection for Long Source Files"
+  year: 2026
+  notes: "Manuscript under review."
+  authors:
+    - family-names: Akeel
+      given-names: Karam
+    - family-names: Abdel Moez
+      given-names: Walid M
+    - family-names: Hafez
+      given-names: Manar M
+references:
+  - type: data
+    title: "SmellyCode++: Multi-Label Dataset for Code Smell Detection"
+    doi: 10.6084/m9.figshare.28519385.v1
+    year: 2025
+    authors:
+      - family-names: Alomari
+        given-names: Nawaf
+      - family-names: Alazba
+        given-names: Amal
+      - family-names: Aljamaan
+        given-names: Hamoud
+      - family-names: Alshayeb
+        given-names: Mohammad
