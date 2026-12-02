@@ -68,11 +68,7 @@ The driver is resumable and budget-aware: it times the first fit and schedules
 the rest against the measured cost, checkpointing work that will not fit rather
 than truncating it. Re-running the identical command continues where it stopped.
 
-## What is not in this repository
 
-Run artifacts — fold-level outputs, per-sample attributions and the statistical
-test tables — are not included. They are available from the corresponding author
-on reasonable request, as stated in the manuscript.
 
 ## Environment
 
